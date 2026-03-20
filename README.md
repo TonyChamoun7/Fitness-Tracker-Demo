@@ -220,7 +220,7 @@ Translation support was implemented across:
 ![Settings](settings.png)
 
 ### Workout History
-![History](hisotry.png)
+![History](history.png)
 
 ### French Localization
 ![French Support](french-view.png)
